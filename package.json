@@ -1,0 +1,10 @@
+ {
+  "name": "tp2_js_fecth_filesystem",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "tp2.js",
+  "scripts": {
+    "start": "node tp2.js"
+  }
+}
+
